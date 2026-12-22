@@ -88,6 +88,7 @@ fmt.Println(len(imgBytes))
 ### Public API
 
 - `DefaultUserAgent()` returns the package default User-Agent string.
+- `DummyUserAgent()` returns a dummy User-Agent string for testing purposes.
 - `Fetch(ctx, rawURL, userAgent, flagHTTP11)` extracts metadata from a page. When `userAgent` is empty, the default value is used. The `flagHTTP11` parameter controls whether to use HTTP/1.1 only.
 - `(*Webinfo).ImageBytes(ctx)` downloads `Webinfo.ImageURL` into memory.
 - `(*Webinfo).DownloadImage(ctx, destDir, temporary)` downloads `Webinfo.ImageURL`. The `destDir` parameter specifies the destination directory, and `temporary` flag indicates if the file should be created as a temporary file.
