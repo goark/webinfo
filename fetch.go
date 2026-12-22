@@ -141,7 +141,12 @@ func Fetch(ctx context.Context, urlStr, userAgent string, forceHTTP11 bool) (inf
 
 // DefaultUserAgent returns the default User-Agent string.
 func DefaultUserAgent() string {
-	return "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0" //dummy user-agent string (ref: https://note.com/kzstock/n/nae18de160dca)
+	return "webinfo/1.0 (+https://github.com/goark/webinfo)" // original User-Agent string for this package (ref: https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/User-Agent)
+}
+
+// DummyUserAgent returns a dummy User-Agent string for testing purposes.
+func DummyUserAgent() string {
+	return "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/162.0" //dummy user-agent string (ref: https://note.com/kzstock/n/nae18de160dca)
 }
 
 // getUserAgent returns ua if non-empty after trimming; otherwise it returns
